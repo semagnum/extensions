@@ -31,9 +31,9 @@ def onerror(func, path, _exc_info):
 
 def get_blender_executable():
     """Blender 4.2 executable needed to build extensions and repository files."""
-    blender_executable = os.environ.get('BLENDER_EXECUTABLE', '')
+    blender_executable = os.environ.get('BLENDER_EXE', '')
     if not blender_executable:
-        raise EnvironmentError('BLENDER_EXECUTABLE not set')
+        raise EnvironmentError('BLENDER_EXE not set')
 
     return blender_executable
 
