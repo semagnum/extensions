@@ -9,3 +9,4 @@ https://codeberg.org/semagnum/shot_matcher
 https://projects.blender.org/SMagnusson/copy_render_command
 https://projects.blender.org/SMagnusson/nview_lite
 https://projects.blender.org/SMagnusson/save_with_prefix
+https://github.com/semagnum/canvas_toolkit

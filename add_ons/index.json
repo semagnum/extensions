@@ -180,6 +180,32 @@
     },
     {
       "schema_version": "1.0.0",
+      "id": "canvas",
+      "name": "Canvas",
+      "tagline": "Create digital painterly canvases",
+      "version": "0.2.2",
+      "type": "add-on",
+      "maintainer": "Spencer Magnusson <semagnum+blenderextensions@gmail.com>",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "4.2.0",
+      "copyright": [
+        "2026 Spencer Magnusson"
+      ],
+      "tags": [
+        "Add Mesh",
+        "Bake",
+        "Material",
+        "Modeling",
+        "Render"
+      ],
+      "archive_url": "./canvas-0.2.2.zip",
+      "archive_size": 18224906,
+      "archive_hash": "sha256:98bf25e414ad4d99d9a7e4181d7602fc0789a9074943366a5b7da53f203573a2"
+    },
+    {
+      "schema_version": "1.0.0",
       "id": "ColorFromMaterial",
       "name": "Material Viewport Color from Nodes",
       "tagline": "Convert shader color to viewport color",
