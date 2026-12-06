@@ -80,9 +80,9 @@ def build():
         id_line = next(line.strip() for line in split_manifest if line.strip().startswith('id'))
         version_line = next(line.strip() for line in split_manifest if line.strip().startswith('version'))
 
-        id = id_line.split('"')[-2]
+        extension_id = id_line.split('"')[-2]
         version = version_line.split('"')[-2]
-        zip_file = addon_directory / '{}-{}.zip'.format(id, version)
+        zip_file = addon_directory / '{}-{}.zip'.format(extension_id, version)
 
         logger.debug('Searching for {}...'.format(zip_file))
         if zip_file.exists():
