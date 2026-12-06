@@ -12,22 +12,22 @@ either from their own repositories or the zip files included in this repository.
 
 ## Includes
 
-[<img src="images/nview_lite.webp" width="960">](https://projects.blender.org/SMagnusson/nview_lite)
+[<img src="images/nview_lite.webp" width="960" alt="Camera logo, labeled 'nView Lite'">](https://projects.blender.org/SMagnusson/nview_lite)
 
 [nView Lite](https://projects.blender.org/SMagnusson/nview_lite),
 a demo version of [nView](https://blendermarket.com/products/nview-v3/)
 to simplify camera-based scene optimization.
 
-[<img src="images/shot_matcher.webp" width="960">](https://codeberg.org/semagnum/shot_matcher)
+[<img src="images/shot_matcher.webp" width="960" alt="3D Blender Suzanne head color matched to the background, labeled 'Shot Matcher / Color matching VFX'">](https://codeberg.org/semagnum/shot_matcher)
 
 [Shot Matcher](https://codeberg.org/semagnum/shot_matcher)
 to simplify basic color matching for compositing visual effects
 
-[<img src="images/blint.webp" width="960">](https://codeberg.org/semagnum/blint)
+[<img src="images/blint.webp" width="960" alt="Lint roller logo, labeled 'BLint'">](https://codeberg.org/semagnum/blint)
 
 [BLint](https://codeberg.org/semagnum/blint) for simplified project standardization and quality checks
 
-[<img src="images/color_from_material.webp" width="960">](https://codeberg.org/semagnum/ColorFromMaterial)
+[<img src="images/color_from_material.webp" width="960" alt="CG car, gradient from greyscale to various colors">](https://codeberg.org/semagnum/ColorFromMaterial)
 
 [Color From Material](https://codeberg.org/semagnum/ColorFromMaterial)
 to quickly generate viewport materials colors based on the shader nodes
