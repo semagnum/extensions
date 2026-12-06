@@ -100,14 +100,14 @@ def build():
                 subprocess.run(cmd, stderr=subprocess.STDOUT, stdout=subprocess.PIPE)
                 updated = True
             except Exception as e:
-                logger.error('Failed to build {}, skipping: {}'.format(cloned_folder, e))
+                logger.exception('Failed to build {}, skipping: {}'.format(cloned_folder, e))
 
         to_delete.append(full_path)
 
     for full_path in to_delete:
         if full_path.exists():
             logger.debug('Deleting temp folder {}...'.format(full_path))
-            shutil.rmtree(full_path, onerror=onerror)
+            shutil.rmtree(full_path, onexc=onerror)
 
     return updated
 
