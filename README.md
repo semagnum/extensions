@@ -12,6 +12,10 @@ either from their own repositories or the zip files included in this repository.
 
 ## Includes
 
+[<img src="images/canvas_toolkit.webp" width="960" alt="Painterly default cube, as seen in Blender">](https://github.com/semagnum/canvas_toolkit)
+
+[Canvas Toolkit](https://github.com/semagnum/canvas_toolkit), a collection of utilities and node assets for my painterly workflow.
+
 [<img src="images/nview_lite.webp" width="960" alt="Camera logo, labeled 'nView Lite'">](https://projects.blender.org/SMagnusson/nview_lite)
 
 [nView Lite](https://projects.blender.org/SMagnusson/nview_lite),
